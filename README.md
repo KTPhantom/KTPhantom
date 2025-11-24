@@ -20,7 +20,7 @@ developer = {
   "name": "Kshitij Tripathi",
   "education": "B.Tech Computer Science @ VIT Bhopal University",
   "location": "Noida, Uttar Pradesh",
-  "interests": ["Machine Learning", "Web Development", "Computer Vision", "Financial Analytics","Business Management],
+  "interests": ["Machine Learning", "Web Development", "Computer Vision", "Financial Analytics","Business Management"],
   "leadership": "Co-Lead for Content Writing Domain @ Google Developer Groups",
   "focus": "Building meaningful and viable products for real-world applications",
   "fun_fact": "I have a strong sense for business and management related stuff"
