@@ -7,15 +7,19 @@ I build things that run unattended in the real world: data pipelines, LLM agents
 ## Featured work
 
 **[CoachELA](https://github.com/KTPhantom/coachELA)** · TypeScript, VS Code API, LLM integrations
+
 A coding coach inside VS Code that explains its suggestions and lets the developer approve or undo each change. Measured with a 21-case evaluation set (95.2% valid responses), with prompt-injection defenses and secret redaction.
 
 **[RecruTorr](https://github.com/KTPhantom/RecruTorr)** · Python, Telegram, TF-IDF, pytest
+
 A zero-cost, privacy-first Telegram bot that matches students' resumes to verified off-campus openings, pulled from Greenhouse, Lever, Ashby, SmartRecruiters and RSS feeds, and checked for freshness, duplicates and scam signals.
 
 **[F1 Driver Fingerprinting](https://github.com/KTPhantom/f1-driver-fingerprinting)** · Python · [live demo](https://f1-driver-fingerprinting.vercel.app/)
+
 Turns raw Formula 1 telemetry into unsupervised "driver fingerprints" that can be re-identified on circuits the model has not seen.
 
 **[Exam Prep AI Agent](https://github.com/KTPhantom/exam-helper-agent)** · Python, Gemini API, GitHub Actions
+
 RSS → Gemini summarization → daily email digest for CDS/AFCAT prep. Runs on a GitHub Actions cron at zero hosting cost, with YAML-configured sources, a dry-run mode and no secrets in code.
 
 ## Experience
